@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Digital Graffiti Coloring</title>
+  <link rel="shortcut icon" href="../background/favicon.ico" type="image/x-icon">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="../css/all.css">
+  <!-- Pickr CSS -->
+  <link rel="stylesheet" href="../css/pickr.css">
+  <link rel="stylesheet" href="../css/index.css" />
+  <link rel="stylesheet" href="../css/global.css">
+</head>
+<body>
+  <div class="app">
+    <div class="controls">
+      <!-- Color Picker Row -->
+      <div class="color-picker-row">
+        <div id="currentColor"></div>
+        <i class="fas fa-eye-dropper color-icon"></i>
+      </div>
+
+      <!-- Palette -->
+      <div class="palette" id="palette"></div>
+
+      <!-- Brush Sizes -->
+      <div id="brushSizesContainer">
+        <div id="brushSizes"></div>
+      </div>
+
+      <!-- Actions -->
+      <div class="buttons">
+        <button id="undo"><i class="fas fa-undo"></i></button>
+        <button id="redo"><i class="fas fa-redo"></i></button>
+        <button id="clear"><i class="fas fa-trash-alt"></i></button>
+        <button id="save"><i class="fas fa-save"></i></button>
+      </div>
+    </div> <!-- Close controls div -->
+
+    <canvas id="board"></canvas>
+  </div>
+
+  <!-- Pickr JS -->
+  <script src="../js/pickr.js"></script>
+  <script src="../js/index.js"></script>
+</body>
+</html>

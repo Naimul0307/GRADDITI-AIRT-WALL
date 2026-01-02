@@ -1,0 +1,12 @@
+GRADDITI-AIRT-WALL/
+│
+├─ public/
+│   ├─ assets
+│   ├─ css
+│   ├─ script.js
+│   ├─ images
+│   ├─ js
+│   └─ templates
+│    ├─ index.html
+│    └─ welcome.html
+└─ server.js

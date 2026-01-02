@@ -1,0 +1,168 @@
+    /* Preview wrapper */
+    .preview-wrapper {
+      background: var(--window-bg);
+      box-shadow: 0 8px 20px var(--window-shadow);
+      border-radius: 20px;
+      padding: 20px;
+      max-width: 900px;
+      width: 95%;
+      text-align: center;
+      backdrop-filter: blur(6px);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: var(--text-color);
+      text-shadow: 1px 1px 4px var(--window-shadow);
+    }
+
+    #previewContainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      max-width: 100%;
+      max-height: 80vh; /* fits in viewport height */
+      overflow: hidden;
+    }
+
+    #previewContainer img {
+      max-width: 100%;
+      max-height: 80vh; /* constrain image height */
+      object-fit: contain; /* maintain aspect ratio */
+      border-radius: 12px;
+      border: 3px solid var(--border-color);
+      box-shadow: 0 4px 15px var(--window-shadow);
+    }
+
+    .actions {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .btn {
+      background: var(--button-bg);
+      color: var(--text-color);
+      padding: 10px 20px;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn:hover {
+      background: var(--button-hover-bg);
+      box-shadow: 0 0 10px var(--button-hover-shadow);
+    }
+
+    /* Loader (full modal style) */
+    .loader-wrapper {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--window-shadow);
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      z-index: 9999;
+    }
+
+        .loader {
+        width: 50px;
+        padding: 8px;
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: var(--success);
+        --_m: 
+            conic-gradient(var(--loader-transparent) 10%, var(--loader-primary)),
+            linear-gradient(var(--loader-primary) 0 0) content-box;
+        -webkit-mask: var(--_m);
+                mask: var(--_m);
+        -webkit-mask-composite: source-out;
+                mask-composite: subtract;
+        animation: l3 1s infinite linear;
+        margin-bottom: 15px;
+        }
+
+    @keyframes l3 { to { transform: rotate(1turn); } }
+
+    .loader-text {
+      font-size: 1.2rem;
+      color: var(--text-color);
+      font-weight: bold;
+    }
+
+    /* Modals */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--window-shadow);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    .modal-content {
+      background: var(--controls-bg);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+      color: var(--text-color);
+      position: relative;
+    }
+
+    .modal input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    .close {
+      cursor: pointer;
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      font-size: 1.5rem;
+      color: var(--text-color);
+    }
+
+    #successModal .modal-content, #errorModal .modal-content {
+      max-width: 300px;
+      padding: 30px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.5s;
+    }
+
+    #successModal .modal-content span {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: var(--success);
+    }
+
+    #errorModal .modal-content span {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: var(--error);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: scale(0.8);}
+      to {opacity: 1; transform: scale(1);}
+    }

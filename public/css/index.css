@@ -1,0 +1,161 @@
+.app {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  max-width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+canvas {
+  width: 1200px;
+  max-width: 90%;
+  height: 850px;
+  max-height: 85vh;
+  margin-top: 80px;
+  background: var(--canvas-bg);
+  border-radius: 10px;
+  box-shadow: 0 8px 20px var(--window-shadow);
+  cursor: crosshair;
+}
+
+.controls {
+  background: var(--controls-bg);
+  padding: 20px;
+  margin-top: 80px;
+  border-radius: 10px;
+  width: 140px;
+  box-shadow: 0 8px 20px var(--window-shadow);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Color picker row */
+.color-picker-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.color-icon {
+  color: var(--color-icon);
+  font-size: 20px;
+}
+
+#currentColor {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid var(--color-icon);
+  cursor: pointer;
+}
+
+/* Palette */
+.palette {
+  display: grid;
+  grid-template-columns: repeat(2, 32px);
+  gap: 10px;
+  justify-content: center;
+}
+
+.palette div {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid var(--border-color);
+  transition: transform 0.2s, border 0.2s;
+}
+
+.palette div:hover {
+  border: 2px solid var(--border-color-hover);
+  transform: scale(1.1);
+}
+
+/* Brush sizes */
+#brushSizes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  justify-items: center;
+  align-items: center;
+}
+
+.brushButton {
+  background: var(--brush-btn-bg);
+  color: var(--start-btn-text);
+  border: 2px solid transparent;
+  border-radius: 5px;
+  padding: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: border 0.2s, transform 0.2s;
+  width: 100%;
+  justify-content: center;
+}
+
+.brushButton i {
+  font-size: 18px;
+}
+
+.brushButton:hover {
+  transform: scale(1.1);
+  border-color: var(--border-color-hover);
+}
+
+.brushButton.selected {
+  border-color: var(--border-color-selected);
+  background: var(--brush-btn-bg-selected);
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  justify-items: center;
+  align-items: center;
+}
+
+button {
+  margin: 3px 0;
+  padding: 8px 12px;
+  background: var(--button-bg);
+  color: var(--start-btn-text);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+button:hover {
+  background-color: var(--button-hover-bg);
+  box-shadow: 0 8px 20px var(--button-hover-shadow);
+  transform: translateY(-3px) scale(1.1);
+}
+
+/* Responsive adjustments for mobile & portrait */
+@media (max-width: 1344px) {
+  .app {
+    flex-direction: row; 
+    gap: 15px;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  canvas {
+    width: 80%;
+    height: auto;
+  }
+
+  .controls {
+    width: 10%;
+    flex-direction: column;
+  }
+}
+

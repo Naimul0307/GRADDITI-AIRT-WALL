@@ -1,0 +1,21 @@
+{
+  "name": "gradditi-airt-wall",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package-win": "electron-packager . GradditiAirtWall --platform=win32 --arch=x64 --icon=public/background/favicon.ico --overwrite --out=dist --extra-resource=tools/SumatraPDF"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "image-size": "^2.0.2",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.6",
+    "pdfkit": "^0.17.2"
+  },
+  "devDependencies": {
+    "electron": "^38.1.0",
+    "electron-packager": "^17.1.2"
+  }
+}

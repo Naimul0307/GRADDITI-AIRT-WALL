@@ -1,0 +1,115 @@
+/* Global Reset & Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+:root {
+  --background-landscape: url('../background/Untitled-1.jpg');
+  --background-portrait: url('../background/Untitled-2.jpg');
+
+  --font-family: Arial, sans-serif;
+  --font-style: normal;
+  --body-bg: #CDCAC203;
+  --controls-bg: #2c2c2c;
+  --canvas-bg: rgba(255, 255, 255, 0.493);
+  --brush-btn-bg: #444;
+  --brush-btn-bg-selected: #333;
+  --button-bg: #555;
+  --button-hover-bg: #4caf50;
+  --text-color: white;
+  --window-bg: #2C2C2C2B;
+  --window-shadow: rgba(0,0,0,0.7);
+  --start-btn-bg: #028E09;
+  --start-btn-bg-hover: #005a9e;
+  --start-btn-text: white;
+  --border-color: #ccc;
+  --border-color-hover: #fff;
+  --border-color-selected: lime;
+  --button-hover-shadow: #4caf50cc;
+  --color-icon: #fff;
+  --success:#4CAF50;
+  --error:#FF3B30;
+  --loader-primary:#000;
+  --loader-transparent:#0000;
+  --palette-color-1: #EA0808;
+  --palette-color-2: #007A3D;
+  --palette-color-3: #000000;
+  --palette-color-4: #D78F8F;
+  --palette-color-5: #FFD700;
+  --palette-color-6: #94CCFF;
+  --palette-color-7: #FF69B4;
+  --palette-color-8: #8A2BE2;
+  --palette-color-9: #FF4500;
+  --palette-color-10: #00CED1;
+  --palette-color-11: #ADFF2F;
+  --palette-color-12: #FF1493;
+  --palette-color-13: #4B0082;
+  --palette-color-14: #00FF7F;
+  --palette-color-15: #D98A2A;
+  --palette-color-16: #DF7D91;
+}
+
+/* Font Faces (as in your previous code) */
+@font-face { font-family: 'Aref Ruqaa'; src: url('../font/ArefRuqaa-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Cossette Titre'; src: url('../font/CossetteTitre-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Epunda Sans'; src: url('../font/EpundaSans-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Libertinus Sans'; src: url('../font/LibertinusSans-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Mozilla Headline'; src: url('../font/MozillaHeadline-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Nunito'; src: url('../font/Nunito-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+
+/* BODY & Responsive Background */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  font-style: var(--font-style);
+  color: var(--text-color);
+  height: 100%;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--body-bg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Portrait mode */
+@media (orientation: portrait) {
+  body {
+    background-image: var(--background-portrait);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    width: 100%;
+  }
+}
+
+/* Landscape mode */
+@media (orientation: landscape) {
+  body {
+    background-image: var(--background-landscape);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    width: 100%;
+  }
+}
+
+/* Inputs/Buttons inherit font */
+input, select, textarea, button {
+  font-family: var(--font-family);
+  font-style: var(--font-style);
+}
+
+/* Optional: Responsive flex layout for small screens */
+@media (max-width: 900px) {
+  body {
+    flex-direction: column;
+  }
+}

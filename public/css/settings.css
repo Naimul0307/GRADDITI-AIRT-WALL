@@ -1,0 +1,310 @@
+/* General headings */
+h2, h3 {
+  margin-top: 1em;
+  font-family: 'Mozilla Headline', sans-serif;
+  color: var(--text-color);
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 1.5em;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+/* Select dropdowns */
+select {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid var(--border-color);
+  background-color: var(--controls-bg);
+  color: var(--text-color);
+  outline: none;
+  transition: border 0.3s;
+}
+
+select:hover {
+  border-color: var(--border-color-hover);
+}
+
+/* Color Picker Grid */
+#colorPickersContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Individual color picker */
+.color-picker {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  border: 2px solid var(--border-color);
+  cursor: pointer;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.color-picker:hover {
+  transform: scale(1.1);
+  border-color: var(--border-color-hover);
+}
+
+/* Image upload container */
+.form-group.image-upload {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5em;
+}
+
+/* File input styling like select dropdowns */
+input[type="file"] {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid var(--border-color);
+  background-color: var(--controls-bg);
+  color: var(--text-color);
+  outline: none;
+  cursor: pointer;
+  transition: border 0.3s;
+}
+
+input[type="file"]:hover {
+  border-color: var(--border-color-hover);
+}
+
+/* Background Thumbnails (keep original size) */
+img.thumb {
+  width: 120px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  margin-top: 8px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px var(--window-shadow);
+}
+
+/* Small delete button */
+button.delete-btn {
+  margin-top: 5px;
+  width: 60px;
+  height: 30px;
+  padding: 0;
+  font-size: 14px;
+  line-height: 30px;
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button.delete-btn:hover {
+  background-color: var(--button-hover-bg);
+  transform: scale(1.05);
+}
+
+/* Save button */
+#saveSettings {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: var(--start-btn-bg);
+  color: var(--start-btn-text);
+  transition: background 0.3s, transform 0.2s;
+}
+
+#saveSettings:hover {
+  background-color: var(--start-btn-bg-hover);
+  transform: scale(1.05);
+}
+
+/* Assets thumbnails grid */
+#assetsThumbContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 80px);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Each thumbnail wrapper */
+.asset-thumb-wrapper {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.asset-thumb-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  border: 2px solid var(--border-color);
+}
+
+/* Delete button on asset */
+.asset-delete-btn {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 20px;
+  height: 20px;
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  border: none;
+  border-radius: 50%;
+  font-size: 14px;
+  line-height: 18px;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 5px var(--window-shadow);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.asset-delete-btn:hover {
+  background-color: var(--button-hover-bg);
+  transform: scale(1.1);
+}
+
+/* Settings wrapper */
+.settings-wrapper {
+  background-color: var(--window-bg);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px var(--window-shadow);
+  width: 600px;
+  max-width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+/* Brush size inputs container */
+#brushInputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+/* Individual brush size input */
+.brush-size-input {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid var(--border-color);
+  background-color: var(--controls-bg);
+  color: var(--text-color);
+  outline: none;
+  width: 60px;
+  text-align: center;
+  transition: border 0.3s;
+}
+
+.brush-size-input:hover {
+  border-color: var(--border-color-hover);
+}
+
+/* Save brush button */
+#saveBrush {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  transition: background 0.3s, transform 0.2s;
+}
+
+#saveBrush:hover {
+  background-color: var(--button-hover-bg);
+  transform: scale(1.05);
+}
+
+/* Email inputs styling like other inputs */
+input[type="number"],
+#emailInput,
+#emailPasswordInput {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid var(--border-color);
+  background-color: var(--controls-bg);
+  color: var(--text-color);
+  outline: none;
+  width: 100%;
+  transition: border 0.3s;
+}
+
+input[type="number"]:hover,
+#emailInput:hover,
+#emailPasswordInput:hover {
+  border-color: var(--border-color-hover);
+}
+
+
+/* Save email button styling like other buttons */
+#saveEmail {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  transition: background 0.3s, transform 0.2s;
+}
+
+#saveEmail:hover {
+  background-color: var(--button-hover-bg);
+  transform: scale(1.05);
+}
+
+.save-btn {
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: var(--button-bg);
+  color: var(--text-color);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.save-btn:hover {
+  background-color: var(--button-hover-bg);
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 700px) {
+  #colorPickersContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .settings-wrapper {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  #colorPickersContainer {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

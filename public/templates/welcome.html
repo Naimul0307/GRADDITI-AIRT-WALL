@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="../background/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../css/welcome.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <title>Welcome - Digital Graffiti Coloring</title>
+</head>
+<body>
+
+  <div class="desktop-window">
+    <h1>Welcome!</h1>
+    <p>Press start to begin coloring your artwork.</p>
+    <button class="start-button" id="startBtn">Start</button>
+  </div>
+<script>
+  document.getElementById("startBtn").addEventListener("click", () => {
+    window.location.assign("/gallery");
+  });
+</script>
+
+</body>
+</html>

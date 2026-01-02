@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRADDITI-AIRT-WALL — Settings</title>
+  <link rel="stylesheet" href="../css/settings.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/pickr.css">
+</head>
+<body>
+  <div class="settings-wrapper">
+    <h2>Font Settings</h2>
+
+    <!-- Font Family -->
+    <div class="form-group">
+      <label for="fontFamily">Font Family</label>
+      <select id="fontFamily">
+        <option value="Arial, sans-serif">Arial</option>
+        <option value="'Aref Ruqaa', serif">Aref Ruqaa</option>
+        <option value="'Cossette Titre', serif">Cossette Titre</option>
+        <option value="'Epunda Sans', serif">Epunda Sans</option>
+        <option value="'Libertinus Sans', serif">Libertinus Sans</option>
+        <option value="'Mozilla Headline', serif">Mozilla Headline</option>
+        <option value="'Nunito', serif">Nunito</option>
+      </select>
+    </div>
+
+    <!-- Font Style -->
+    <div class="form-group">
+      <label for="fontStyle">Font Style</label>
+      <select id="fontStyle">
+        <option value="normal">Normal</option>
+        <option value="bold">Bold</option>
+        <option value="italic">Italic</option>
+      </select>
+    </div>
+   
+    <h3>Theme Colors</h3>
+    <div id="colorPickersContainer"></div>
+
+    <h3>Upload Background Images</h3>
+
+    <!-- Landscape Upload -->
+    <div class="form-group image-upload">
+      <label for="landscapeUpload">Landscape Background</label>
+      <input type="file" id="landscapeUpload" accept="image/*">
+      <img id="landscapeUploadThumb" class="thumb" src="" alt="Landscape">
+      <button id="deleteLandscapeUpload" class="delete-btn">Delete</button>
+    </div>
+
+    <!-- Portrait Upload -->
+    <div class="form-group image-upload">
+      <label for="portraitUpload">Portrait Background</label>
+      <input type="file" id="portraitUpload" accept="image/*">
+      <img id="portraitUploadThumb" class="thumb" src="" alt="Portrait">
+      <button id="deletePortraitUpload" class="delete-btn">Delete</button>
+    </div>
+
+    <h3>Upload Assets Images</h3>
+    <div class="form-group image-upload">
+      <label for="assetsUpload">Assets Images</label>
+      <input type="file" id="assetsUpload" accept="image/*" multiple>
+      <div id="assetsThumbContainer" class="thumb-container"></div>
+    </div>
+    <h3>Brush Sizes</h3>
+    <div class="form-group" id="brushSizesContainer">
+      <label>Brush Sizes</label>
+      <div id="brushInputs"></div>
+      <button id="saveBrush">Save</button>
+    </div>
+    <h3>Email Settings</h3>
+    <div class="form-group">
+      <label for="emailInput">Email</label>
+      <input type="email" id="emailInput" placeholder="Enter email">
+    </div>
+    <div class="form-group">
+      <label for="emailPasswordInput">Email Password / App Password</label>
+      <input type="password" id="emailPasswordInput" placeholder="Enter password">
+    </div>
+    <button id="saveEmail">Save Email Settings</button>
+    <h3>Export Settings</h3>
+
+    <div class="form-group">
+      <label for="exportWidth">Width (px)</label>
+      <input type="number" id="exportWidth" min="1">
+    </div>
+
+    <div class="form-group">
+      <label for="exportHeight">Height (px)</label>
+      <input type="number" id="exportHeight" min="1">
+    </div>
+
+    <div class="form-group">
+      <label for="exportQuality">Image Quality (0–1)</label>
+      <input type="number" id="exportQuality" min="0" max="1" step="0.01">
+    </div>
+
+    <div class="form-group">
+      <label for="exportOrientation">Orientation</label>
+      <select id="exportOrientation">
+        <option value="landscape">Landscape</option>
+        <option value="portrait">Portrait</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <button id="saveExportSettings" class="save-btn">Save Export Settings</button>
+    </div>
+
+    <h3>Print Settings</h3>
+    <div class="form-group">
+      <label for="printerSelect">Default Printer</label>
+      <select id="printerSelect"></select>
+    </div>
+    <div class="form-group">
+      <label for="printerOrientation">Default Orientation</label>
+      <select id="printerOrientation">
+        <option value="landscape">Landscape</option>
+        <option value="portrait">Portrait</option>
+      </select>
+    </div>
+    <button id="savePrintSettings" class="save-btn">Save Print Settings</button>
+  <script src="../js/pickr.js"></script>
+  <script src="../js/settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Preview Saved Image</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="../background/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/preview.css">
+</head>
+<body>
+  <div class="preview-wrapper">
+    <h1>Here’s Your Image</h1>
+    <div id="previewContainer"></div>
+    <div class="actions">
+      <button id="emailBtn" class="btn">Send via Email</button>
+      <button id="printBtn" class="btn">Print</button>
+      <a href="/" class="btn">Back to Home</a>
+    </div>
+  </div>
+
+  <!-- Email Modal -->
+  <div id="emailModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2>Send Image by Email</h2>
+      <input type="email" id="emailInput" placeholder="Enter recipient email" required>
+      <button id="sendEmailBtn" class="btn">Send</button>
+    </div>
+  </div>
+
+  <!-- Loader -->
+  <div class="loader-wrapper" id="loaderWrapper">
+    <div class="loader"></div>
+    <div class="loader-text">Sending...</div>
+  </div>
+
+  <!-- Success Modal -->
+  <div id="successModal" class="modal">
+    <div class="modal-content">
+      <span>✅</span>
+      <div>Email sent successfully!</div>
+    </div>
+  </div>
+
+  <!-- Error Modal -->
+  <div id="errorModal" class="modal">
+    <div class="modal-content">
+      <span>❌</span>
+      <div id="errorMessage">Failed to send email!</div>
+    </div>
+  </div>
+<script src="../js/preview.js"></script>
+</body>
+</html>
